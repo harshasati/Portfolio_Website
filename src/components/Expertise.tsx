@@ -7,38 +7,37 @@ import '../assets/styles/Expertise.scss';
 
 const labelsFirst = [
     "React",
-    "TypeScript",
-    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
     "HTML5",
     "CSS3",
-    "SASS",
-    "Flask",
-    "Python",
-    "SQL",
-    "PostgreSQL",
-    "Postman"
+    "Tailwind CSS",
+    "Bootstrap",
+    "JWT",
+    "REST API"
 ];
 
 const labelsSecond = [
     "Git",
-    "GitHub Actions",
-    "Docker",
-    "AWS",
-    "Azure",
-    "Linux",
-    "Snowflake",
-    "Pandas",
-    "Selenium",
+    "GitHub",
+    "NPM",
+    "Postman",
+    "SQL"
 ];
 
 const labelsThird = [
-    "OpenAI",
-    "Groq",
-    "LangChain",
-    "Qdrant",
-    "Hugging Face",
-    "LlamaIndex",
-    "Streamlit",
+    "DBMS",
+    "DSA",
+    "OOPS",
+    "API Development",
+    "Agile"
+];
+
+const labelsLanguages = [
+    "Java",
+    "JavaScript",
+    "SQL"
 ];
 
 function Expertise() {
@@ -49,8 +48,8 @@ function Expertise() {
             <div className="skills-grid">
                 <div className="skill">
                     <FontAwesomeIcon icon={faReact} size="3x"/>
-                    <h3>Full Stack Web Development</h3>
-                    <p>I have built a diverse array of web applications from scratch using modern technologies such as React and Flask. I have a strong proficiency in the SDLC process and frontend + backend development.</p>
+                    <h3>Full Stack Web Development (MERN)</h3>
+                    <p>Hands-on building secure, scalable web apps with React, Node.js, Express.js, and MongoDB. Proficient in REST APIs, authentication, responsive UI, and performance optimization through indexing and query tuning.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsFirst.map((label, index) => (
@@ -61,8 +60,8 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faDocker} size="3x"/>
-                    <h3>DevOps & Automation</h3>
-                    <p>Once the application is built, I help clients set up DevOps testing, CI/CD pipelines, and deployment automation to support the successful Go-Live.</p>
+                    <h3>Tools & Platforms</h3>
+                    <p>Practical experience with Git-based workflows, API testing, and package management. Comfortable working with relational data and developer tooling to support end-to-end delivery.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsSecond.map((label, index) => (
@@ -73,11 +72,23 @@ function Expertise() {
 
                 <div className="skill">
                     <FontAwesomeIcon icon={faPython} size="3x"/>
-                    <h3>GenAI & LLM</h3>
-                    <p>Stay relevant in the market by leveraging the latest AI models in your projects. I have professional experience building enterprise grade GenAI-enabled solutions to empower intelligent decision making.</p>
+                    <h3>Core Knowledge & Practices</h3>
+                    <p>Strong foundation in computer science and software engineering: data structures, object-oriented design, database systems, API development, and agile collaboration.</p>
                     <div className="flex-chips">
                         <span className="chip-title">Tech stack:</span>
                         {labelsThird.map((label, index) => (
+                            <Chip key={index} className='chip' label={label} />
+                        ))}
+                    </div>
+                </div>
+
+                <div className="skill">
+                    <FontAwesomeIcon icon={faPython} size="3x"/>
+                    <h3>Languages</h3>
+                    <p>Comfortable working across backend and frontend stacks using modern programming languages.</p>
+                    <div className="flex-chips">
+                        <span className="chip-title">Languages:</span>
+                        {labelsLanguages.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>

@@ -55,6 +55,7 @@ function Contact() {
         <div className="contact_wrapper">
           <h1>Contact Me</h1>
           <p>Got a project waiting to be realized? Let's collaborate and make it happen!</p>
+          <p>Pune, India • harshasati12345@gmail.com • +91 9176469851 • <a href="https://www.linkedin.com/in/harsh-asati-a999092b2/" target="_blank" rel="noreferrer">LinkedIn</a></p>
           <Box
             ref={form}
             component="form"
